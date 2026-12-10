@@ -1,0 +1,20 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+- name: JP-Narashino-Sony-Network-Communications-Inc-IPPure0-HTTP
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7160
+  username: 06H61DQ6F57G0CV4QP2PPHJEI77BFH02UN72JFCKBMH7BURE6J65E78JV4
+  password: ''
+  udp: false
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - JP-Narashino-Sony-Network-Communications-Inc-IPPure0-HTTP
+rules:
+- MATCH,PROXY
